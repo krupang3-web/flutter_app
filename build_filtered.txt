@@ -1,0 +1,2908 @@
+﻿
+  build_log.txt:549:[ 
+       ] Transforming 
+kotlin-daemon-embeddab
+le-1.9.22.jar (org.jet
+brains.kotlin:kotlin-d
+aemon-embeddable:1.9.2
+2) with Instrumentatio
+nAnalysisTransform
+  build_log.txt:550:[ 
+       ] Transforming 
+kotlin-daemon-client-1
+.9.22.jar (org.jetbrai
+ns.kotlin:kotlin-daemo
+n-client:1.9.22) with 
+InstrumentationAnalysi
+sTransform
+  build_log.txt:551:[ 
+       ] Transforming 
+kotlinx-coroutines-cor
+e-jvm-1.5.0.jar (org.j
+etbrains.kotlinx:kotli
+nx-coroutines-core-jvm
+:1.5.0) with Instrumen
+tationAnalysisTransfor
+m
+  build_log.txt:552:[ 
+       ] Transforming 
+kotlin-scripting-jvm-1
+.9.22.jar (org.jetbrai
+ns.kotlin:kotlin-scrip
+ting-jvm:1.9.22) with 
+InstrumentationAnalysi
+sTransform
+  build_log.txt:553:[ 
+       ] Transforming 
+kotlin-scripting-commo
+n-1.9.22.jar (org.jetb
+rains.kotlin:kotlin-sc
+ripting-common:1.9.22)
+ with InstrumentationA
+nalysisTransform
+> build_log.txt:554:[ 
+       ] Transforming 
+failureaccess-1.0.1.ja
+r (com.google.guava:fa
+ilureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  build_log.txt:555:[ 
+       ] Transforming 
+listenablefuture-9999.
+0-empty-to-avoid-confl
+ict-with-guava.jar (co
+m.google.guava:listena
+blefuture:9999.0-empty
+-to-avoid-conflict-wit
+h-guava) with Instrume
+ntationAnalysisTransfo
+rm
+  build_log.txt:556:[ 
+       ] Transforming 
+commons-logging-1.2.ja
+r (commons-logging:com
+mons-logging:1.2) 
+with InstrumentationAn
+alysisTransform
+  build_log.txt:557:[ 
+       ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  build_log.txt:558:[ 
+       ] Transforming 
+netty-codec-socks-4.1.
+93.Final.jar (io.netty
+:netty-codec-socks:4.1
+.93.Final) with Instru
+mentationAnalysisTrans
+form
+  build_log.txt:559:[ 
+       ] Transforming 
+netty-codec-4.1.93.Fin
+al.jar (io.netty:netty
+-codec:4.1.93.Final) 
+with InstrumentationAn
+alysisTransform
+  build_log.txt:977:[ 
+       ] Transforming 
+kotlin-daemon-client-1
+.9.22.jar (org.jetbrai
+ns.kotlin:kotlin-daemo
+n-client:1.9.22) with 
+ExternalDependencyInst
+rumentingArtifactTrans
+form
+  build_log.txt:978:[ 
+       ] Transforming 
+kotlin-scripting-jvm-1
+.9.22.jar (org.jetbrai
+ns.kotlin:kotlin-scrip
+ting-jvm:1.9.22) with 
+MergeInstrumentationAn
+alysisTransform
+  build_log.txt:979:[ 
+       ] Transforming 
+kotlinx-coroutines-cor
+e-jvm-1.5.0.jar (org.j
+etbrains.kotlinx:kotli
+nx-coroutines-core-jvm
+:1.5.0) with ExternalD
+ependencyInstrumenting
+ArtifactTransform
+  build_log.txt:980:[ 
+       ] Transforming 
+kotlin-scripting-commo
+n-1.9.22.jar (org.jetb
+rains.kotlin:kotlin-sc
+ripting-common:1.9.22)
+ with InstrumentationA
+nalysisTransform
+  build_log.txt:981:[ 
+       ] Transforming 
+kotlin-scripting-commo
+n-1.9.22.jar (org.jetb
+rains.kotlin:kotlin-sc
+ripting-common:1.9.22)
+ with MergeInstrumenta
+tionAnalysisTransform
+> build_log.txt:982:[ 
+       ] Transforming 
+failureaccess-1.0.1.ja
+r (com.google.guava:fa
+ilureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+> build_log.txt:983:[ 
+       ] Transforming 
+failureaccess-1.0.1.ja
+r (com.google.guava:fa
+ilureaccess:1.0.1) 
+with MergeInstrumentat
+ionAnalysisTransform
+  build_log.txt:984:[ 
+       ] Transforming 
+listenablefuture-9999.
+0-empty-to-avoid-confl
+ict-with-guava.jar (co
+m.google.guava:listena
+blefuture:9999.0-empty
+-to-avoid-conflict-wit
+h-guava) with Instrume
+ntationAnalysisTransfo
+rm
+> build_log.txt:985:[ 
+       ] Transforming 
+failureaccess-1.0.1.ja
+r (com.google.guava:fa
+ilureaccess:1.0.1) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  build_log.txt:986:[ 
+       ] Transforming 
+kotlin-scripting-commo
+n-1.9.22.jar (org.jetb
+rains.kotlin:kotlin-sc
+ripting-common:1.9.22)
+ with ExternalDependen
+cyInstrumentingArtifac
+tTransform
+  build_log.txt:987:[ 
+       ] Transforming 
+listenablefuture-9999.
+0-empty-to-avoid-confl
+ict-with-guava.jar (co
+m.google.guava:listena
+blefuture:9999.0-empty
+-to-avoid-conflict-wit
+h-guava) with MergeIns
+trumentationAnalysisTr
+ansform
+  build_log.txt:988:[ 
+       ] Transforming 
+commons-logging-1.2.ja
+r (commons-logging:com
+mons-logging:1.2) 
+with InstrumentationAn
+alysisTransform
+  build_log.txt:989:[ 
+       ] Transforming 
+listenablefuture-9999.
+0-empty-to-avoid-confl
+ict-with-guava.jar (co
+m.google.guava:listena
+blefuture:9999.0-empty
+-to-avoid-conflict-wit
+h-guava) with External
+DependencyInstrumentin
+gArtifactTransform
+  build_log.txt:990:[ 
+       ] Transforming 
+kotlin-scripting-jvm-1
+.9.22.jar (org.jetbrai
+ns.kotlin:kotlin-scrip
+ting-jvm:1.9.22) with 
+ExternalDependencyInst
+rumentingArtifactTrans
+form
+  build_log.txt:1041: 
+   + CategoryInfo    
+  build_log.txt:1042: 
+         : NotSpeci  
+  build_log.txt:1043: 
+ fied: ([   +1 ms]   
+  build_log.txt:1044: 
+ Warn...ast 2.1.0    
+  build_log.txt:1045: 
+soon.:String) []    
+> 
+build_log.txt:1046:, 
+RemoteException
+  build_log.txt:1047: 
+   + FullyQualifiedE 
+  build_log.txt:1048: 
+  rrorId : NativeCo  
+  build_log.txt:1049: 
+ mmandError
+  build_log.txt:1050: 
+  
+build_log.txt:1051:[  
+ +3 ms] 
+  
+build_log.txt:1312:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:1313:[  
+      ] Transforming k
+otlin-daemon-client-1.
+8.20.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:1.8.20) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:1314:[  
+      ] Transforming k
+otlinx-coroutines-core
+-jvm-1.5.0.jar (org.je
+tbrains.kotlinx:kotlin
+x-coroutines-core-jvm:
+1.5.0) with Instrument
+ationAnalysisTransform
+  
+build_log.txt:1315:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.20.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.20) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:1316:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.20.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.20) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:1317:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:1318:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:1319:[  
+      ] Transforming 
+xml-apis-1.4.01.jar (x
+ml-apis:xml-apis:1.4.0
+1) with Instrumentatio
+nAnalysisTransform
+  
+build_log.txt:1320:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:1321:[  
+      ] Transforming k
+otlin-stdlib-common-1.
+8.20-RC2.jar (org.jetb
+rains.kotlin:kotlin-st
+dlib-common:1.8.20-RC2
+) with Instrumentation
+AnalysisTransform
+  
+build_log.txt:1322:[  
+      ] Transforming g
+rpc-context-1.45.1.jar
+ (io.grpc:grpc-context
+:1.45.1) with Instrume
+ntationAnalysisTransfo
+rm
+  
+build_log.txt:1726:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.20.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.20) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:1727:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:1728:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.20.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.20) with M
+ergeInstrumentationAna
+lysisTransform
+  
+build_log.txt:1729:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.20.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.20) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:1730:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.20.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.20) 
+with MergeInstrumentat
+ionAnalysisTransform
+> 
+build_log.txt:1731:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:1732:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:1733:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:1734:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.20.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.20) with E
+xternalDependencyInstr
+umentingArtifactTransf
+orm
+  
+build_log.txt:1735:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.20.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.20) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+> 
+build_log.txt:1736:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:1737:[  
+      ] Transforming k
+otlinx-coroutines-core
+-jvm-1.5.0.jar (org.je
+tbrains.kotlinx:kotlin
+x-coroutines-core-jvm:
+1.5.0) with ExternalDe
+pendencyInstrumentingA
+rtifactTransform
+  
+build_log.txt:1738:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:1739:[  
+      ] Transforming 
+xml-apis-1.4.01.jar (x
+ml-apis:xml-apis:1.4.0
+1) with Instrumentatio
+nAnalysisTransform
+  
+build_log.txt:1740:[  
+      ] Transforming 
+xml-apis-1.4.01.jar (x
+ml-apis:xml-apis:1.4.0
+1) with MergeInstrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:1741:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:1915:[  
+      ] Transforming k
+otlin-daemon-embeddabl
+e-1.9.10.jar (org.jetb
+rains.kotlin:kotlin-da
+emon-embeddable:1.9.10
+) with Instrumentation
+AnalysisTransform
+  
+build_log.txt:1916:[  
+      ] Transforming k
+otlin-daemon-client-1.
+9.10.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:1.9.10) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:1917:[  
+      ] Transforming k
+otlinx-coroutines-core
+-jvm-1.5.0.jar (org.je
+tbrains.kotlinx:kotlin
+x-coroutines-core-jvm:
+1.5.0) with Instrument
+ationAnalysisTransform
+  
+build_log.txt:1918:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+9.10.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.9.10) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:1919:[  
+      ] Transforming k
+otlin-scripting-common
+-1.9.10.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.9.10) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:1920:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:1921:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:1922:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:1923:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:1924:[  
+      ] Transforming n
+etty-codec-socks-4.1.9
+3.Final.jar (io.netty:
+netty-codec-socks:4.1.
+93.Final) with Instrum
+entationAnalysisTransf
+orm
+  
+build_log.txt:1925:[  
+      ] Transforming n
+etty-codec-4.1.93.Fina
+l.jar (io.netty:netty-
+codec:4.1.93.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2335:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+9.10.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.9.10) with M
+ergeInstrumentationAna
+lysisTransform
+  
+build_log.txt:2336:[  
+      ] Transforming k
+otlin-scripting-common
+-1.9.10.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.9.10) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2337:[  
+      ] Transforming k
+otlinx-coroutines-core
+-jvm-1.5.0.jar (org.je
+tbrains.kotlinx:kotlin
+x-coroutines-core-jvm:
+1.5.0) with ExternalDe
+pendencyInstrumentingA
+rtifactTransform
+  
+build_log.txt:2338:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+9.10.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.9.10) with E
+xternalDependencyInstr
+umentingArtifactTransf
+orm
+  
+build_log.txt:2339:[  
+      ] Transforming k
+otlin-scripting-common
+-1.9.10.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.9.10) 
+with MergeInstrumentat
+ionAnalysisTransform
+> 
+build_log.txt:2340:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2341:[  
+      ] Transforming k
+otlin-scripting-common
+-1.9.10.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.9.10) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+> 
+build_log.txt:2342:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:2343:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:2344:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:2345:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:2346:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+  
+build_log.txt:2347:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2353:[  
+      ] Transforming n
+etty-codec-socks-4.1.9
+3.Final.jar (io.netty:
+netty-codec-socks:4.1.
+93.Final) with MergeIn
+strumentationAnalysisT
+ransform
+  
+build_log.txt:2354:[  
+      ] Transforming n
+etty-codec-4.1.93.Fina
+l.jar (io.netty:netty-
+codec:4.1.93.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2355:[  
+      ] Transforming n
+etty-codec-4.1.93.Fina
+l.jar (io.netty:netty-
+codec:4.1.93.Final) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:2356:[  
+      ] Transforming n
+etty-transport-4.1.93.
+Final.jar (io.netty:ne
+tty-transport:4.1.93.F
+inal) with Instrumenta
+tionAnalysisTransform
+  
+build_log.txt:2357:[  
+      ] Transforming n
+etty-codec-4.1.93.Fina
+l.jar (io.netty:netty-
+codec:4.1.93.Final) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+> 
+build_log.txt:2358:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:2359:[  
+      ] Transforming n
+etty-transport-4.1.93.
+Final.jar (io.netty:ne
+tty-transport:4.1.93.F
+inal) with MergeInstru
+mentationAnalysisTrans
+form
+  
+build_log.txt:2360:[  
+      ] Transforming n
+etty-buffer-4.1.93.Fin
+al.jar (io.netty:netty
+-buffer:4.1.93.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2361:[  
+      ] Transforming n
+etty-buffer-4.1.93.Fin
+al.jar (io.netty:netty
+-buffer:4.1.93.Final) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:2362:[  
+      ] Transforming n
+etty-resolver-4.1.93.F
+inal.jar (io.netty:net
+ty-resolver:4.1.93.Fin
+al) with Instrumentati
+onAnalysisTransform
+  
+build_log.txt:2363:[  
+      ] Transforming n
+etty-codec-socks-4.1.9
+3.Final.jar (io.netty:
+netty-codec-socks:4.1.
+93.Final) with Externa
+lDependencyInstrumenti
+ngArtifactTransform
+  
+build_log.txt:2508:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2509:[  
+      ] Transforming k
+otlin-daemon-client-1.
+8.22.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:1.8.22) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:2510:[  
+      ] Transforming k
+otlinx-coroutines-core
+-jvm-1.5.0.jar (org.je
+tbrains.kotlinx:kotlin
+x-coroutines-core-jvm:
+1.5.0) with Instrument
+ationAnalysisTransform
+  
+build_log.txt:2511:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.22.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.22) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:2512:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.22.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.22) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:2513:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2514:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:2515:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:2516:[  
+      ] Transforming n
+etty-codec-socks-4.1.9
+3.Final.jar (io.netty:
+netty-codec-socks:4.1.
+93.Final) with Instrum
+entationAnalysisTransf
+orm
+  
+build_log.txt:2517:[  
+      ] Transforming n
+etty-codec-4.1.93.Fina
+l.jar (io.netty:netty-
+codec:4.1.93.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2518:[  
+      ] Transforming n
+etty-transport-4.1.93.
+Final.jar (io.netty:ne
+tty-transport:4.1.93.F
+inal) with Instrumenta
+tionAnalysisTransform
+  
+build_log.txt:2928:[  
+ +1 ms] Transforming k
+otlin-scripting-jvm-1.
+8.22.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.22) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:2929:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.22.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.22) with M
+ergeInstrumentationAna
+lysisTransform
+  
+build_log.txt:2930:[  
+ +1 ms] Transforming k
+otlin-scripting-common
+-1.8.22.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.22) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:2931:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.22.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.22) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:2932:[  
+      ] Transforming k
+otlin-scripting-jvm-1.
+8.22.jar (org.jetbrain
+s.kotlin:kotlin-script
+ing-jvm:1.8.22) with E
+xternalDependencyInstr
+umentingArtifactTransf
+orm
+> 
+build_log.txt:2933:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:2934:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:2935:[  
+      ] Transforming k
+otlin-daemon-client-1.
+8.22.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:1.8.22) with E
+xternalDependencyInstr
+umentingArtifactTransf
+orm
+  
+build_log.txt:2936:[  
+      ] Transforming k
+otlinx-coroutines-core
+-jvm-1.5.0.jar (org.je
+tbrains.kotlinx:kotlin
+x-coroutines-core-jvm:
+1.5.0) with ExternalDe
+pendencyInstrumentingA
+rtifactTransform
+> 
+build_log.txt:2937:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:2938:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:2939:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:2940:[  
+      ] Transforming k
+otlin-scripting-common
+-1.8.22.jar (org.jetbr
+ains.kotlin:kotlin-scr
+ipting-common:1.8.22) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:2941:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:2942:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+  
+build_log.txt:3076:[  
+      ] Transforming n
+etty-handler-4.1.110.F
+inal.jar (io.netty:net
+ty-handler:4.1.110.Fin
+al) with Instrumentati
+onAnalysisTransform
+  
+build_log.txt:3077:[  
+      ] Transforming n
+etty-transport-native-
+unix-common-4.1.110.Fi
+nal.jar (io.netty:nett
+y-transport-native-uni
+x-common:4.1.110.Final
+) with Instrumentation
+AnalysisTransform
+  
+build_log.txt:3078:[  
+      ] Transforming c
+hecker-qual-3.43.0.jar
+ (org.checkerframework
+:checker-qual:3.43.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3079:[  
+      ] Transforming 
+apksig-8.12.1.jar (com
+.android.tools.build:a
+pksig:8.12.1) with Ins
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:3080:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with Instrume
+ntationAnalysisTransfo
+rm
+> 
+build_log.txt:3081:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3082:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:3083:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:3084:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:3085:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3086:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Instr
+umentationAnalysisTran
+sform
+  
+build_log.txt:3426:[  
+      ] Transforming 
+jsr305-3.0.2.jar (com.
+google.code.findbugs:j
+sr305:3.0.2) with Exte
+rnalDependencyInstrume
+ntingArtifactTransform
+  
+build_log.txt:3427:[  
+      ] Transforming 
+apksig-8.12.1.jar (com
+.android.tools.build:a
+pksig:8.12.1) with Ins
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:3428:[  
+      ] Transforming 
+apksig-8.12.1.jar (com
+.android.tools.build:a
+pksig:8.12.1) with Mer
+geInstrumentationAnaly
+sisTransform
+  
+build_log.txt:3429:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with Instrume
+ntationAnalysisTransfo
+rm
+  
+build_log.txt:3430:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with MergeIns
+trumentationAnalysisTr
+ansform
+> 
+build_log.txt:3431:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:3432:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:3433:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:3434:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:3435:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:3436:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+  
+build_log.txt:3437:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:3443:[  
+      ] Transforming c
+hecker-qual-3.43.0.jar
+ (org.checkerframework
+:checker-qual:3.43.0) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:3444:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Merge
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:3445:[  
+      ] Transforming n
+etty-codec-4.1.110.Fin
+al.jar (io.netty:netty
+-codec:4.1.110.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3446:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with External
+DependencyInstrumentin
+gArtifactTransform
+  
+build_log.txt:3447:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+ExternalDependencyInst
+rumentingArtifactTrans
+form
+> 
+build_log.txt:3448:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:3449:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with ExternalD
+ependencyInstrumenting
+ArtifactTransform
+  
+build_log.txt:3450:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:3451:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Exte
+rnalDependencyInstrume
+ntingArtifactTransform
+  
+build_log.txt:3452:[  
+      ] Transforming n
+etty-codec-4.1.110.Fin
+al.jar (io.netty:netty
+-codec:4.1.110.Final) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:3453:[  
+      ] Transforming n
+etty-transport-4.1.110
+.Final.jar (io.netty:n
+etty-transport:4.1.110
+.Final) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:3579:[  
+      ] Transforming n
+etty-handler-4.1.110.F
+inal.jar (io.netty:net
+ty-handler:4.1.110.Fin
+al) with Instrumentati
+onAnalysisTransform
+  
+build_log.txt:3580:[  
+      ] Transforming n
+etty-transport-native-
+unix-common-4.1.110.Fi
+nal.jar (io.netty:nett
+y-transport-native-uni
+x-common:4.1.110.Final
+) with Instrumentation
+AnalysisTransform
+  
+build_log.txt:3581:[  
+      ] Transforming c
+hecker-qual-3.43.0.jar
+ (org.checkerframework
+:checker-qual:3.43.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3582:[  
++18 ms] Transforming 
+apksig-8.12.1.jar (com
+.android.tools.build:a
+pksig:8.12.1) with Ins
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:3583:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with Instrume
+ntationAnalysisTransfo
+rm
+> 
+build_log.txt:3584:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3585:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:3586:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:3587:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:3588:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3589:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Instr
+umentationAnalysisTran
+sform
+  
+build_log.txt:3930:[  
+      ] Transforming p
+erfmark-api-0.27.0.jar
+ (io.perfmark:perfmark
+-api:0.27.0) with Exte
+rnalDependencyInstrume
+ntingArtifactTransform
+  
+build_log.txt:3931:[  
+      ] Transforming n
+etty-transport-native-
+unix-common-4.1.110.Fi
+nal.jar (io.netty:nett
+y-transport-native-uni
+x-common:4.1.110.Final
+) with ExternalDepende
+ncyInstrumentingArtifa
+ctTransform
+  
+build_log.txt:3932:[  
+      ] Transforming 
+apksig-8.12.1.jar (com
+.android.tools.build:a
+pksig:8.12.1) with Mer
+geInstrumentationAnaly
+sisTransform
+  
+build_log.txt:3933:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with Instrume
+ntationAnalysisTransfo
+rm
+  
+build_log.txt:3934:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with MergeIns
+trumentationAnalysisTr
+ansform
+> 
+build_log.txt:3935:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3936:[  
+      ] Transforming 
+apksig-8.12.1.jar (com
+.android.tools.build:a
+pksig:8.12.1) with Ext
+ernalDependencyInstrum
+entingArtifactTransfor
+m
+> 
+build_log.txt:3937:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:3938:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:3939:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:3940:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:3941:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+  
+build_log.txt:3942:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:3947:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:3948:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Exte
+rnalDependencyInstrume
+ntingArtifactTransform
+  
+build_log.txt:3949:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Instr
+umentationAnalysisTran
+sform
+  
+build_log.txt:3950:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:3951:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with External
+DependencyInstrumentin
+gArtifactTransform
+> 
+build_log.txt:3952:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:3953:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Merge
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:3954:[  
+      ] Transforming n
+etty-codec-4.1.110.Fin
+al.jar (io.netty:netty
+-codec:4.1.110.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:3955:[  
+      ] Transforming n
+etty-codec-4.1.110.Fin
+al.jar (io.netty:netty
+-codec:4.1.110.Final) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:3956:[  
+      ] Transforming n
+etty-transport-4.1.110
+.Final.jar (io.netty:n
+etty-transport:4.1.110
+.Final) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:3957:[  
+      ] Transforming n
+etty-transport-4.1.110
+.Final.jar (io.netty:n
+etty-transport:4.1.110
+.Final) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:4075:[  
+      ] Transforming n
+etty-handler-proxy-4.1
+.72.Final.jar (io.nett
+y:netty-handler-proxy:
+4.1.72.Final) with Ins
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:4076:[  
+      ] Transforming c
+hecker-qual-3.12.0.jar
+ (org.checkerframework
+:checker-qual:3.12.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4077:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:4078:[  
+      ] Transforming 
+apksig-8.0.2.jar (com.
+android.tools.build:ap
+ksig:8.0.2) with Instr
+umentationAnalysisTran
+sform
+  
+build_log.txt:4079:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with Instrume
+ntationAnalysisTransfo
+rm
+> 
+build_log.txt:4080:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4081:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:4082:[  
+      ] Transforming 
+xml-apis-1.4.01.jar (x
+ml-apis:xml-apis:1.4.0
+1) with Instrumentatio
+nAnalysisTransform
+  
+build_log.txt:4083:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:4084:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4085:[  
+      ] Transforming k
+otlin-stdlib-common-1.
+7.10.jar (org.jetbrain
+s.kotlin:kotlin-stdlib
+-common:1.7.10) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:4409:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Exte
+rnalDependencyInstrume
+ntingArtifactTransform
+  
+build_log.txt:4410:[  
+      ] Transforming 
+apksig-8.0.2.jar (com.
+android.tools.build:ap
+ksig:8.0.2) with Merge
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:4411:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with Instrume
+ntationAnalysisTransfo
+rm
+  
+build_log.txt:4412:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with MergeIns
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:4413:[  
+      ] Transforming 
+apksig-8.0.2.jar (com.
+android.tools.build:ap
+ksig:8.0.2) with Exter
+nalDependencyInstrumen
+tingArtifactTransform
+> 
+build_log.txt:4414:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4415:[  
+      ] Transforming 
+javawriter-2.5.0.jar (
+com.squareup:javawrite
+r:2.5.0) with External
+DependencyInstrumentin
+gArtifactTransform
+> 
+build_log.txt:4416:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:4417:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:4418:[  
+      ] Transforming n
+etty-codec-http2-4.1.7
+2.Final.jar (io.netty:
+netty-codec-http2:4.1.
+72.Final) with Externa
+lDependencyInstrumenti
+ngArtifactTransform
+  
+build_log.txt:4419:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:4420:[  
+      ] Transforming 
+xml-apis-1.4.01.jar (x
+ml-apis:xml-apis:1.4.0
+1) with Instrumentatio
+nAnalysisTransform
+> 
+build_log.txt:4421:[  
+      ] Transforming f
+ailureaccess-1.0.1.jar
+ (com.google.guava:fai
+lureaccess:1.0.1) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:4422:[  
+      ] Transforming 
+xml-apis-1.4.01.jar (x
+ml-apis:xml-apis:1.4.0
+1) with MergeInstrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:4423:[  
+      ] Transforming c
+hecker-qual-3.12.0.jar
+ (org.checkerframework
+:checker-qual:3.12.0) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:4424:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with ExternalD
+ependencyInstrumenting
+ArtifactTransform
+  
+build_log.txt:4425:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:4426:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+  
+build_log.txt:4596:[  
+      ] Transforming k
+otlin-tooling-core-2.2
+.20.jar (org.jetbrains
+.kotlin:kotlin-tooling
+-core:2.2.20) with Ins
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:4597:[  
+      ] Transforming k
+otlin-build-tools-api-
+2.2.20.jar (org.jetbra
+ins.kotlin:kotlin-buil
+d-tools-api:2.2.20) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4598:[  
+      ] Transforming k
+otlin-util-klib-2.2.20
+.jar (org.jetbrains.ko
+tlin:kotlin-util-klib:
+2.2.20) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:4599:[  
+      ] Transforming k
+otlin-util-io-2.2.20.j
+ar (org.jetbrains.kotl
+in:kotlin-util-io:2.2.
+20) with Instrumentati
+onAnalysisTransform
+  
+build_log.txt:4600:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.20.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.20) with I
+nstrumentationAnalysis
+Transform
+> 
+build_log.txt:4601:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4602:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:4603:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:4604:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:4605:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:4606:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Instr
+umentationAnalysisTran
+sform
+  
+build_log.txt:5003:[  
+      ] Transforming k
+otlin-native-utils-2.2
+.20.jar (org.jetbrains
+.kotlin:kotlin-native-
+utils:2.2.20) with Ext
+ernalDependencyInstrum
+entingArtifactTransfor
+m
+  
+build_log.txt:5004:[  
+      ] Transforming 
+apksig-8.12.3.jar (com
+.android.tools.build:a
+pksig:8.12.3) with Ext
+ernalDependencyInstrum
+entingArtifactTransfor
+m
+  
+build_log.txt:5005:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.20.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.20) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:5006:[  
+      ] Transforming k
+otlin-build-tools-api-
+2.2.20.jar (org.jetbra
+ins.kotlin:kotlin-buil
+d-tools-api:2.2.20) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:5007:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.20.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.20) with M
+ergeInstrumentationAna
+lysisTransform
+> 
+build_log.txt:5008:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+> 
+build_log.txt:5009:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:5010:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:5011:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:5012:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:5013:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+  
+build_log.txt:5014:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:5019:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Merge
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:5020:[  
+      ] Transforming n
+etty-codec-4.1.110.Fin
+al.jar (io.netty:netty
+-codec:4.1.110.Final) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:5021:[  
+      ] Transforming k
+otlin-util-klib-2.2.20
+.jar (org.jetbrains.ko
+tlin:kotlin-util-klib:
+2.2.20) with ExternalD
+ependencyInstrumenting
+ArtifactTransform
+  
+build_log.txt:5022:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.20.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.20) with E
+xternalDependencyInstr
+umentingArtifactTransf
+orm
+  
+build_log.txt:5023:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+ExternalDependencyInst
+rumentingArtifactTrans
+form
+> 
+build_log.txt:5024:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:5025:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Exter
+nalDependencyInstrumen
+tingArtifactTransform
+  
+build_log.txt:5026:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Exte
+rnalDependencyInstrume
+ntingArtifactTransform
+  
+build_log.txt:5027:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with ExternalD
+ependencyInstrumenting
+ArtifactTransform
+  
+build_log.txt:5028:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:5029:[  
+      ] Transforming k
+otlin-util-io-2.2.20.j
+ar (org.jetbrains.kotl
+in:kotlin-util-io:2.2.
+20) with ExternalDepen
+dencyInstrumentingArti
+factTransform
+  
+build_log.txt:5176:[  
+      ] Transforming k
+otlin-tooling-core-2.2
+.10.jar (org.jetbrains
+.kotlin:kotlin-tooling
+-core:2.2.10) with Ins
+trumentationAnalysisTr
+ansform
+  
+build_log.txt:5177:[  
+      ] Transforming k
+otlin-build-tools-api-
+2.2.10.jar (org.jetbra
+ins.kotlin:kotlin-buil
+d-tools-api:2.2.10) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:5178:[  
+      ] Transforming k
+otlin-util-klib-2.2.10
+.jar (org.jetbrains.ko
+tlin:kotlin-util-klib:
+2.2.10) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:5179:[  
+      ] Transforming k
+otlin-util-io-2.2.10.j
+ar (org.jetbrains.kotl
+in:kotlin-util-io:2.2.
+10) with Instrumentati
+onAnalysisTransform
+  
+build_log.txt:5180:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.10.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.10) with I
+nstrumentationAnalysis
+Transform
+> 
+build_log.txt:5181:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:5182:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:5183:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:5184:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:5185:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:5186:[  
+      ] Transforming n
+etty-codec-socks-4.1.1
+10.Final.jar (io.netty
+:netty-codec-socks:4.1
+.110.Final) with Instr
+umentationAnalysisTran
+sform
+  
+build_log.txt:5584:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.10.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.10) with I
+nstrumentationAnalysis
+Transform
+  
+build_log.txt:5585:[  
+      ] Transforming k
+otlin-build-tools-api-
+2.2.10.jar (org.jetbra
+ins.kotlin:kotlin-buil
+d-tools-api:2.2.10) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:5586:[  
+      ] Transforming k
+otlin-native-utils-2.2
+.10.jar (org.jetbrains
+.kotlin:kotlin-native-
+utils:2.2.10) with Ext
+ernalDependencyInstrum
+entingArtifactTransfor
+m
+  
+build_log.txt:5587:[  
+      ] Transforming k
+otlin-util-io-2.2.10.j
+ar (org.jetbrains.kotl
+in:kotlin-util-io:2.2.
+10) with ExternalDepen
+dencyInstrumentingArti
+factTransform
+  
+build_log.txt:5588:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.10.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.10) with M
+ergeInstrumentationAna
+lysisTransform
+> 
+build_log.txt:5589:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:5590:[  
+      ] Transforming k
+otlin-util-klib-2.2.10
+.jar (org.jetbrains.ko
+tlin:kotlin-util-klib:
+2.2.10) with ExternalD
+ependencyInstrumenting
+ArtifactTransform
+> 
+build_log.txt:5591:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with MergeInstrumentat
+ionAnalysisTransform
+  
+build_log.txt:5592:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with Instrumen
+tationAnalysisTransfor
+m
+  
+build_log.txt:5593:[  
+      ] Transforming l
+istenablefuture-9999.0
+-empty-to-avoid-confli
+ct-with-guava.jar (com
+.google.guava:listenab
+lefuture:9999.0-empty-
+to-avoid-conflict-with
+-guava) with MergeInst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:5594:[  
+      ] Transforming k
+otlin-daemon-client-2.
+2.10.jar (org.jetbrain
+s.kotlin:kotlin-daemon
+-client:2.2.10) with E
+xternalDependencyInstr
+umentingArtifactTransf
+orm
+  
+build_log.txt:5595:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+InstrumentationAnalysi
+sTransform
+  
+build_log.txt:5596:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+MergeInstrumentationAn
+alysisTransform
+> 
+build_log.txt:5597:[  
+      ] Transforming f
+ailureaccess-1.0.2.jar
+ (com.google.guava:fai
+lureaccess:1.0.2) 
+with ExternalDependenc
+yInstrumentingArtifact
+Transform
+  
+build_log.txt:5598:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Inst
+rumentationAnalysisTra
+nsform
+  
+build_log.txt:5599:[  
+      ] Transforming c
+ommons-logging-1.2.jar
+ (commons-logging:comm
+ons-logging:1.2) with 
+ExternalDependencyInst
+rumentingArtifactTrans
+form
+  
+build_log.txt:5600:[  
+      ] Transforming c
+ommons-codec-1.11.jar 
+(commons-codec:commons
+-codec:1.11) with Merg
+eInstrumentationAnalys
+isTransform
+  
+build_log.txt:5601:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with InstrumentationAn
+alysisTransform
+  
+build_log.txt:5602:[  
+      ] Transforming 
+jna-5.6.0.jar (net.jav
+a.dev.jna:jna:5.6.0) 
+with MergeInstrumentat
+ionAnalysisTransform
+  build_log.txt:5670:[
++2009 ms] > Task :app:
+compileFlutterBuildRel
+ease
+  
+build_log.txt:5671:[  
+      ] Caching 
+disabled for task ':ap
+p:compileFlutterBuildR
+elease' because:
+  
+build_log.txt:5672:[  
+      ]   Build cache 
+is disabled
+  
+build_log.txt:5673:[  
+      ]   Caching has 
+not been enabled for 
+the task
+  
+build_log.txt:5674:[  
+      ] Task ':app:com
+pileFlutterBuildReleas
+e' is not up-to-date 
+because:
+> 
+build_log.txt:5675:[  
+      ]   Task has 
+failed previously.
+  
+build_log.txt:5676:[  
+      ] Starting 
+process 'command 'C:\U
+sers\rakho\Downloads\f
+lutter_windows_3.41.4-
+stable\flutter\bin\flu
+tter.bat''. Working 
+directory: D:\neuro 
+cry 
+flutter\flutter_app 
+Command: C:\Users\rakh
+o\Downloads\flutter_wi
+ndows_3.41.4-stable\fl
+utter\bin\flutter.bat 
+--verbose assemble 
+--no-version-check 
+--depfile D:\neuro 
+cry flutter\flutter_ap
+p\build\app\intermedia
+tes\flutter\release/fl
+utter_build.d 
+--output D:\neuro cry 
+flutter\flutter_app\bu
+ild\app\intermediates\
+flutter\release -dTarg
+etFile=lib\main.dart -
+dTargetPlatform=androi
+d -dBuildMode=release 
+-dTrackWidgetCreation=
+true 
+-dTreeShakeIcons=true 
+--DartDefines=RkxVVFRF
+Ul9WRVJTSU9OPTMuNDEuNA
+==,RkxVVFRFUl9DSEFOTkV
+MPXN0YWJsZQ==,RkxVVFRF
+Ul9HSVRfVVJMPWh0dHBzOi
+8vZ2l0aHViLmNvbS9mbHV0
+dGVyL2ZsdXR0ZXIuZ2l0,R
+kxVVFRFUl9GUkFNRVdPUkt
+fUkVWSVNJT049ZmYzN2JlZ
+jYwMw==,RkxVVFRFUl9FTk
+dJTkVfUkVWSVNJT049ZTRi
+OGRjYTNmMQ==,RkxVVFRFU
+l9EQVJUX1ZFUlNJT049My4
+xMS4x -dFlavor= -dAndr
+oidArchs=android-arm 
+android-arm64 
+android-x64 
+-dMinSdkVersion=24 and
+roid_aot_bundle_releas
+e_android-arm android_
+aot_bundle_release_and
+roid-arm64 android_aot
+_bundle_release_androi
+d-x64
+  
+build_log.txt:5677:[  
+      ] Successfully 
+started process 
+'command 'C:\Users\rak
+ho\Downloads\flutter_w
+indows_3.41.4-stable\f
+lutter\bin\flutter.bat
+''
+  build_log.txt:5678:[
++4192 ms] [ +710 ms] 
+Artifact Instance of 
+'MaterialFonts' is 
+not required, 
+skipping update.
+  
+build_log.txt:5679:[  
+      ] [   +1 ms] 
+Artifact Instance of 
+'GradleWrapper' is 
+not required, 
+skipping update.
+  
+build_log.txt:5680:[  
+      ] [        ] 
+Artifact Instance of '
+AndroidGenSnapshotArti
+facts' is not 
+required, skipping 
+update.
+  build_log.txt:5780:[
++7503 ms] [+7554 ms] 
+  build_log.txt:5781:/
+C:/Users/rakho/AppDat
+  build_log.txt:5782:a
+/Local/Pub/Cache/host
+  build_log.txt:5783:e
+d/pub.dev/record_linu
+  build_log.txt:5784:x
+-0.7.2/lib/record_lin
+> build_log.txt:5785:u
+x.dart:12:7: Error: 
+  build_log.txt:5786:T
+he non-abstract 
+  build_log.txt:5787:c
+lass 'RecordLinux' 
+  
+build_log.txt:5788:is 
+missing 
+  build_log.txt:5789:i
+mplementations for 
+  build_log.txt:5790:t
+hese members:
+  
+build_log.txt:5837:[ 
++663 ms] [ +660 ms] 
+  build_log.txt:5838:/
+C:/Users/rakho/AppDat
+  build_log.txt:5839:a
+/Local/Pub/Cache/host
+  build_log.txt:5840:e
+d/pub.dev/record_linu
+  build_log.txt:5841:x
+-0.7.2/lib/record_lin
+> build_log.txt:5842:u
+x.dart:36:16: Error: 
+  build_log.txt:5843:T
+he method 'RecordLinu
+  build_log.txt:5844:x
+.hasPermission' has 
+  build_log.txt:5845:f
+ewer named arguments 
+  build_log.txt:5846:t
+han those of 
+  build_log.txt:5847:o
+verridden method 'Rec
+  build_log.txt:5873: 
+              ^
+  build_log.txt:5874:[
++9204 ms] [+9257 ms] 
+Persisting file store
+  
+build_log.txt:5875:[  
+      ] [   +7 ms] 
+Done persisting file 
+store
+  
+build_log.txt:5876:[  
+ +1 ms] [   +5 ms] 
+  build_log.txt:5877:T
+arget kernel_snapshot
+> build_log.txt:5878:_
+program failed: 
+> build_log.txt:5879:E
+xception
+  
+build_log.txt:5880:[  
+      ]            
+  
+build_log.txt:5881:#0 
+     
+  build_log.txt:5882:K
+ernelSnapshot.build (
+  build_log.txt:5883:p
+ackage:flutter_tools/
+  build_log.txt:5884:s
+rc/build_system/targe
+  build_log.txt:6163:<
+asynchronous 
+  build_log.txt:6164:s
+uspension>
+  
+build_log.txt:6165:[  
+      ] [        ] 
+Running 1 shutdown 
+hook
+  
+build_log.txt:6166:[  
+      ] [   +3 ms] 
+Shutdown hooks 
+complete
+  
+build_log.txt:6167:[ 
++282 ms] [ +269 ms] 
+exiting with code 1
+> 
+build_log.txt:6168:[ 
++110 ms] > Task :app:c
+ompileFlutterBuildRele
+ase FAILED
+  
+build_log.txt:6169:[ 
++497 ms] Could not 
+execute [report 
+metric STATISTICS_COLL
+ECT_METRICS_OVERHEAD]
+  
+build_log.txt:6170:[  
+      ] Could not 
+execute [report 
+metric STATISTICS_COLL
+ECT_METRICS_OVERHEAD]
+> 
+build_log.txt:6171:[  
++91 ms] FAILURE: 
+> build_log.txt:6172:B
+uild failed with an 
+> build_log.txt:6173:e
+xception.
+  
+build_log.txt:6174:[  
+      ] * What 
+  build_log.txt:6175:w
+ent wrong:
+  
+build_log.txt:6176:[  
+ +1 ms] Execution 
+> build_log.txt:6177:f
+ailed for task ':app:
+  build_log.txt:6178:c
+ompileFlutterBuildRel
+  build_log.txt:6179:e
+ase'.
+  
+build_log.txt:6180:[  
+      ] > Process 
+  build_log.txt:6181:'
+command 'C:\Users\rak
+  build_log.txt:6182:h
+o\Downloads\flutter_w
+  build_log.txt:6193:i
+nsights.
+  
+build_log.txt:6194:[  
+      ] > Get more 
+  build_log.txt:6195:h
+elp at https://help.g
+  build_log.txt:6196:r
+adle.org.
+  
+build_log.txt:6197:[  
+      ] * 
+> build_log.txt:6198:E
+xception is:
+  
+build_log.txt:6199:[  
+      ] org.gradle.
+  build_log.txt:6200:a
+pi.tasks.TaskExecutio
+> build_log.txt:6201:n
+Exception: Execution 
+> build_log.txt:6202:f
+ailed for task ':app:
+  build_log.txt:6203:c
+ompileFlutterBuildRel
+  build_log.txt:6204:e
+ase'.
+  
+build_log.txt:6205:[  
+      ] 	at org.gra
+  build_log.txt:6206:d
+le.api.internal.tasks
+  build_log.txt:6207:.
+execution.ExecuteActi
+  build_log.txt:6254:a
+va:74)
+  
+build_log.txt:6255:[  
+      ] 	at org.gra
+  build_log.txt:6256:d
+le.api.internal.tasks
+  build_log.txt:6257:.
+execution.CatchExcept
+  build_log.txt:6258:i
+onTaskExecuter.execut
+> build_log.txt:6259:e
+(CatchExceptionTaskEx
+  build_log.txt:6260:e
+cuter.java:36)
+  
+build_log.txt:6261:[  
+      ] 	at org.gra
+  build_log.txt:6262:d
+le.api.internal.tasks
+  build_log.txt:6263:.
+execution.EventFiring
+  build_log.txt:6264:T
+askExecuter$1.execute
+  build_log.txt:6566:t
+.FutureTask.run(Unkno
+  
+build_log.txt:6567:wn 
+Source)
+  
+build_log.txt:6568:[  
+      ] 	at org.gra
+  build_log.txt:6569:d
+le.internal.concurren
+  build_log.txt:6570:t
+.ExecutorPolicy$Catch
+> build_log.txt:6571:A
+ndRecordFailures.onEx
+  build_log.txt:6572:e
+cute(ExecutorPolicy.j
+  build_log.txt:6573:a
+va:64)
+  
+build_log.txt:6574:[  
+      ] 	at org.gra
+  build_log.txt:6575:d
+le.internal.concurren
+  build_log.txt:6576:t
+.AbstractManagedExecu
+  
+build_log.txt:6589:[  
+      ] 	at java.ba
+  build_log.txt:6590:s
+e/java.lang.Thread.ru
+  build_log.txt:6591:n
+(Unknown Source)
+  
+build_log.txt:6592:[  
+      ] Caused by: 
+  build_log.txt:6593:o
+rg.gradle.process.int
+> build_log.txt:6594:e
+rnal.ExecException: 
+  build_log.txt:6595:P
+rocess 'command 'C:\U
+  build_log.txt:6596:s
+ers\rakho\Downloads\f
+  build_log.txt:6597:l
+utter_windows_3.41.4-
+  build_log.txt:6598:s
+table\flutter\bin\flu
+  build_log.txt:6599:t
+ter.bat'' finished 
+  build_log.txt:7203:a
+va:74)
+  
+build_log.txt:7204:[  
+      ] 	at org.gra
+  build_log.txt:7205:d
+le.api.internal.tasks
+  build_log.txt:7206:.
+execution.CatchExcept
+  build_log.txt:7207:i
+onTaskExecuter.execut
+> build_log.txt:7208:e
+(CatchExceptionTaskEx
+  build_log.txt:7209:e
+cuter.java:36)
+  
+build_log.txt:7210:[  
+      ] 	at org.gra
+  build_log.txt:7211:d
+le.api.internal.tasks
+  build_log.txt:7212:.
+execution.EventFiring
+  build_log.txt:7213:T
+askExecuter$1.execute
+  build_log.txt:7515:t
+.FutureTask.run(Unkno
+  
+build_log.txt:7516:wn 
+Source)
+  
+build_log.txt:7517:[  
+      ] 	at org.gra
+  build_log.txt:7518:d
+le.internal.concurren
+  build_log.txt:7519:t
+.ExecutorPolicy$Catch
+> build_log.txt:7520:A
+ndRecordFailures.onEx
+  build_log.txt:7521:e
+cute(ExecutorPolicy.j
+  build_log.txt:7522:a
+va:64)
+  
+build_log.txt:7523:[  
+      ] 	at org.gra
+  build_log.txt:7524:d
+le.internal.concurren
+  build_log.txt:7525:t
+.AbstractManagedExecu
+  build_log.txt:7537:S
+ource)
+  
+build_log.txt:7538:[  
+      ] 	at java.ba
+  build_log.txt:7539:s
+e/java.lang.Thread.ru
+  build_log.txt:7540:n
+(Unknown Source)
+  
+build_log.txt:7541:[  
+      ] BUILD 
+> build_log.txt:7542:F
+AILED in 51s
+  
+build_log.txt:7543:[  
+      ] 9 actionable 
+tasks: 5 executed, 4 
+up-to-date
+  
+build_log.txt:7544:[ 
++367 ms] Watched 
+directory 
+hierarchies: [C:\Users
+\rakho\Downloads\flutt
+er_windows_3.41.4-stab
+le\flutter\packages\fl
+utter_tools\gradle]
+  build_log.txt:7545:[
++1396 ms] Running 
+Gradle task 
+'assembleRelease'... 
+(completed in 53.2s)
+  
+build_log.txt:7546:[ 
++278 ms] "flutter 
+apk" took 55,592ms.
+  
+build_log.txt:7547:[ 
++209 ms] Gradle 
+  build_log.txt:7548:t
+ask assembleRelease 
+> build_log.txt:7549:f
+ailed with exit code 
+  build_log.txt:7550:1
+  
+build_log.txt:7551:[  
+      ] 
+  build_log.txt:7552: 
+          #0      
+  build_log.txt:7553:t
+hrowToolExit (package
+  build_log.txt:7554::
+flutter_tools/src/bas
+
+

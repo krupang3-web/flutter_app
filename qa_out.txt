@@ -1,0 +1,19 @@
+﻿
+=== NeuroCry QA API Integration Tests ===
+
+[TEST] POST /api/auth/register
+Γ£à Registration passed.
+
+[TEST] POST /api/auth/login
+Γ£à Login passed.
+
+[TEST] POST /api/patients
+Γ£à Patient Creation passed.
+
+[TEST] POST /api/analyze/audio
+Γ£à Audio Analysis (Mock) passed.
+
+[TEST] GET /api/dashboard
+Γ£à Dashboard load passed.
+
+[TEST] GET /api/history

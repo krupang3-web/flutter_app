@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Baby Cry Analysis - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0dccf2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(13, 204, 242, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(13, 204, 242, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-primary/10">
+<div class="text-primary flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center font-display uppercase tracking-widest">Neural Profile</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-12 bg-transparent text-primary">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto">
+<!-- Avatar Section -->
+<div class="flex p-8 @container">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="relative">
+<!-- Glow effect -->
+<div class="absolute inset-0 bg-primary/20 blur-2xl rounded-full"></div>
+<div class="relative bg-center bg-no-repeat aspect-square bg-cover rounded-full border-2 border-primary p-1" data-alt="Modern professional male portrait avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJBiPxYkVJDc-7yGsWo27Z_mrlCVnOjJNIF6D0JvzJ7kY6JL-1qCDmjHCEp-A-tSPPbGp5I0N0BTbjt78qA2tuqiLijOkUls9WRCsylfwB4YpLTEqVQ4_fRlzgLu7hKcrLCJEtmcjwfbqYoG10F7UtaAT8oxHPts-_ONzohAzk-CtE2RJ8l-22y6bDKJxKDSIDFk6oVxwViiuam1q6GESZ9RU7jTgLc_a3pGcFBEa0-7Yli6OqxsY3aA4vV85aO_w7ymtszWP2Y3mL");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-background-dark rounded-full p-1 border-4 border-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight text-center font-display">Alex Johnson</p>
+<p class="text-primary text-sm font-medium leading-normal text-center tracking-widest uppercase opacity-80">Premium AI Member</p>
+</div>
+</div>
+</div>
+<!-- Menu Groups -->
+<div class="px-4 space-y-2">
+<h3 class="text-primary text-xs font-bold leading-tight tracking-[0.2em] uppercase px-2 pb-2 pt-4 opacity-70">General</h3>
+<!-- Account Settings -->
+<div class="flex items-center gap-4 glass-panel px-4 py-4 rounded-xl justify-between group cursor-pointer hover:bg-primary/10 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">manage_accounts</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-none">Account Settings</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">Privacy, Security, and Linked Data</p>
+</div>
+</div>
+<div class="shrink-0 text-primary/40 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<h3 class="text-primary text-xs font-bold leading-tight tracking-[0.2em] uppercase px-2 pb-2 pt-6 opacity-70">System Diagnostics</h3>
+<!-- AI Engine Info -->
+<div class="flex items-center gap-4 glass-panel px-4 py-4 rounded-xl justify-between group cursor-pointer hover:bg-primary/10 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">memory</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-none">AI Engine Info</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">Cry-Analysis Model v4.2.0-beta</p>
+</div>
+</div>
+<div class="shrink-0 text-primary/40 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- App Version -->
+<div class="flex items-center gap-4 glass-panel px-4 py-4 rounded-xl justify-between group">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">info</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-none">App Version</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">Build 1024.9 - Up to date</p>
+</div>
+</div>
+<div class="shrink-0 px-2">
+<span class="text-[10px] font-bold py-1 px-2 rounded bg-primary/20 text-primary uppercase tracking-tighter">Stable</span>
+</div>
+</div>
+</div>
+<!-- Logout Section -->
+<div class="p-8 mt-4">
+<button class="w-full flex items-center justify-center gap-2 py-4 rounded-xl border border-red-500/30 text-red-500 hover:bg-red-500/10 transition-all font-bold tracking-widest uppercase text-sm">
+<span class="material-symbols-outlined text-lg">logout</span>
+                Terminate Session
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="border-t border-primary/10 bg-background-light dark:bg-background-dark px-4 pb-6 pt-2">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium uppercase tracking-tighter">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<p class="text-[10px] font-medium uppercase tracking-tighter">Analysis</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">insights</span>
+<p class="text-[10px] font-medium uppercase tracking-tighter">Insights</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<div class="relative">
+<span class="material-symbols-outlined font-fill">person</span>
+<div class="absolute -top-1 -right-1 size-2 bg-primary rounded-full"></div>
+</div>
+<p class="text-[10px] font-medium uppercase tracking-tighter">Profile</p>
+</a>
+</div>
+</nav>
+</body></html>

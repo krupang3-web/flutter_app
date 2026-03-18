@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CrySense AI Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0dccf2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(13, 204, 242, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(13, 204, 242, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(13, 204, 242, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen selection:bg-primary/30">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden bg-gradient-to-b from-background-dark via-[#0a1416] to-background-dark">
+<!-- Top Navigation / Header -->
+<header class="flex items-center p-6 justify-between">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="size-12 rounded-full border-2 border-primary/30 p-0.5">
+<img alt="Parent Avatar" class="rounded-full size-full object-cover" data-alt="Profile picture of a smiling parent" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzdWhqXOmAmW3XkZXlTA-CaR3qVPJonvONqNreZ4Hd2mpCYIcG84mZDksOna1MjIkZlk8aOP2kyKP6VigriRVhCPyjJHJndtSsZ8YdpuqAA2SY2lv90kHj7WhvVHSR4AqsPRkz7IKEA9xBQ4K34wTGS2ayYe2cpnlLxHrDcBdEP6_xnAPT6xnTUnRNNLv1Cu41remYSDX4Ax1f2FCaleiKyhGviW9sWRYTAEvWjlNYKfoQzdM7vvGry8y8sEnqAER77kb-ZYZA8SlI"/>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 rounded-full border-2 border-background-dark"></div>
+</div>
+<div>
+<h1 class="text-xl font-bold leading-tight tracking-tight">Hello, Sarah</h1>
+<div class="flex items-center gap-1.5">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<p class="text-xs font-medium text-primary uppercase tracking-widest">AI Monitoring Active</p>
+</div>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-xl size-12 glass-card hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-6 pb-32">
+<!-- AI Status Section -->
+<section class="mb-8">
+<div class="glass-card rounded-2xl p-5 border-primary/20 bg-gradient-to-br from-primary/10 to-transparent">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-lg font-bold mb-1">System Health</h3>
+<p class="text-sm text-slate-400">Deep neural network is processing environmental audio</p>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+</div>
+<div class="w-full bg-slate-800 rounded-full h-1.5 mb-2">
+<div class="bg-primary h-1.5 rounded-full neon-glow" style="width: 85%"></div>
+</div>
+<p class="text-[10px] text-slate-500 uppercase font-bold tracking-tighter">Confidence Score: 94.2%</p>
+</div>
+</section>
+<!-- Metrics Grid -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<!-- Total Analyses -->
+<div class="glass-card flex flex-col gap-2 rounded-2xl p-5 transition-transform hover:scale-[1.02]">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<p class="text-slate-400 text-sm font-medium">Total Analyses</p>
+<p class="text-2xl font-bold leading-tight">1,284</p>
+</div>
+<!-- Last Analysis -->
+<div class="glass-card flex flex-col gap-2 rounded-2xl p-5 transition-transform hover:scale-[1.02]">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<p class="text-slate-400 text-sm font-medium">Last Scan</p>
+<p class="text-2xl font-bold leading-tight text-primary">2m <span class="text-sm font-normal text-slate-400">ago</span></p>
+</div>
+<!-- Pain Cries -->
+<div class="glass-card flex flex-col gap-2 rounded-2xl p-5 border-red-500/10 hover:bg-red-500/5 transition-transform hover:scale-[1.02]">
+<div class="size-10 rounded-lg bg-red-500/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-red-400">ecg_heart</span>
+</div>
+<p class="text-slate-400 text-sm font-medium">Pain Detected</p>
+<p class="text-2xl font-bold leading-tight">12</p>
+</div>
+<!-- Hunger Cries -->
+<div class="glass-card flex flex-col gap-2 rounded-2xl p-5 border-orange-500/10 hover:bg-orange-500/5 transition-transform hover:scale-[1.02]">
+<div class="size-10 rounded-lg bg-orange-500/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-orange-400">restaurant</span>
+</div>
+<p class="text-slate-400 text-sm font-medium">Hunger Cries</p>
+<p class="text-2xl font-bold leading-tight">45</p>
+</div>
+</div>
+<!-- Recent Activity List -->
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Recent Insights</h2>
+<button class="text-primary text-sm font-medium">View History</button>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4 glass-card p-4 rounded-xl">
+<div class="size-12 rounded-full bg-orange-500/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-orange-400">child_care</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Hunger Detected</h4>
+<p class="text-xs text-slate-400 italic">"Rhythmic, low-intensity crying patterns"</p>
+</div>
+<div class="text-right">
+<p class="text-xs text-slate-500">14:20</p>
+</div>
+</div>
+<div class="flex items-center gap-4 glass-card p-4 rounded-xl border-primary/20">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Quiet Environment</h4>
+<p class="text-xs text-slate-400">Ambient levels normal. Baby is likely sleeping.</p>
+</div>
+<div class="text-right">
+<p class="text-xs text-slate-500">13:45</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-full px-6 flex justify-center z-50">
+<button class="w-full max-w-md bg-primary hover:bg-primary/90 text-background-dark py-5 px-8 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 shadow-[0_0_30px_rgba(13,204,242,0.5)] transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-3xl group-hover:scale-110 transition-transform">mic</span>
+                Record or Upload Cry Audio
+            </button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-40 bg-background-dark/80 backdrop-blur-xl border-t border-primary/10">
+<div class="flex items-center justify-around px-2 py-4 max-w-lg mx-auto">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-primary fill-1">grid_view</span>
+<span class="text-[10px] font-bold text-primary uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">history</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">History</span>
+</a>
+<div class="w-16"></div> <!-- Spacer for FAB visibility if needed -->
+<a class="flex flex-col items-center gap-1 text-slate-500 group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">monitoring</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Trends</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Settings</span>
+</a>
+</div>
+</nav>
+<!-- Background decorative elements -->
+<div class="fixed top-[-10%] left-[-10%] size-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-[-5%] right-[-5%] size-80 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+</div>
+</body></html>

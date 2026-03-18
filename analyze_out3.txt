@@ -1,0 +1,7 @@
+﻿Analyzing flutter_app...                                        
+
+   info - Don't invoke 'print' in production code - fix_opacity.dart:6:5 - avoid_print
+   info - Don't invoke 'print' in production code - fix_opacity.dart:27:11 - avoid_print
+   info - Don't invoke 'print' in production code - fix_opacity.dart:32:3 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\features\cry_upload\screens\cry_upload_screen.dart:69:20 - use_build_context_synchronously
+

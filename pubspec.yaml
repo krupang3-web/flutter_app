@@ -1,0 +1,42 @@
+name: flutter_app
+description: NeuroCry AI — ANTIGRAVITY Baby Cry Analysis Dashboard
+publish_to: 'none'
+
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.2.0
+  shared_preferences: ^2.2.3
+  file_picker: ^10.3.10
+  google_fonts: ^6.3.2
+  provider: ^6.1.2
+  percent_indicator: ^4.2.3
+  shimmer: ^3.0.0
+  camera: ^0.11.0+2
+  camera_windows: ^0.2.2+1
+  permission_handler: ^11.3.1
+  record: ^5.2.0
+  audio_waveforms: ^1.2.0
+  animate_do: ^3.3.4
+  fl_chart: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+dependency_overrides:
+  vector_math: ^2.2.0
+  record: ^5.2.0
+  record_android: ^1.2.0
+  record_linux: ^1.1.0
+  record_platform_interface: ^1.2.0

@@ -1,0 +1,9 @@
+﻿Analyzing flutter_app...                                        
+
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:429:11 - prefer_const_constructors
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\main_shell.dart:1:8 - unnecessary_import
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\widgets\ai_analysis_modules.dart:273:32 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\widgets\ai_analysis_modules.dart:273:33 - prefer_const_constructors
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\widgets\sidebar.dart:1:8 - unnecessary_import
+
+5 issues found. (ran in 16.9s)

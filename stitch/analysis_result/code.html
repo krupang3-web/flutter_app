@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0dccf2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(13, 204, 242, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .success-glow {
+            box-shadow: 0 0 40px rgba(13, 204, 242, 0.15);
+        }
+        .progress-ring {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between p-6">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800/50">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight">Analysis Result</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800/50">
+<span class="material-symbols-outlined">share</span>
+</button>
+</header>
+<main class="flex-1 px-6 flex flex-col items-center">
+<!-- Confidence Circle Visualization -->
+<div class="relative flex items-center justify-center my-8">
+<svg class="w-48 h-48">
+<circle class="text-slate-200 dark:text-slate-800" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary progress-ring" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-dasharray="502.65" stroke-dashoffset="40.21" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-5xl font-bold text-primary">92%</span>
+<span class="text-xs uppercase tracking-widest opacity-60">Confidence</span>
+</div>
+<!-- Success Glow -->
+<div class="absolute inset-0 rounded-full success-glow -z-10 bg-primary/5"></div>
+</div>
+<!-- Floating Glassmorphic Card -->
+<div class="glass-card w-full rounded-xl p-8 mb-8 text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50"></div>
+<div class="mb-4 inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<h2 class="text-2xl font-bold mb-2">Pain Cry Detected</h2>
+<p class="text-slate-600 dark:text-slate-400 font-medium">Urgent attention recommended for your baby.</p>
+</div>
+<!-- Recommendations Section -->
+<div class="w-full space-y-4 mb-8">
+<h3 class="text-sm font-bold uppercase tracking-widest text-primary/80 px-1">Recommendations</h3>
+<div class="grid grid-cols-1 gap-3">
+<div class="flex items-start gap-4 p-4 rounded-xl bg-slate-200/50 dark:bg-slate-800/40 border border-slate-300/20">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-sm leading-relaxed">Check for physical discomfort, tight clothing, or diaper needs.</p>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-slate-200/50 dark:bg-slate-800/40 border border-slate-300/20">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-sm leading-relaxed">Offer gentle physical contact or rocking to soothe distress.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Actions -->
+<div class="p-6 space-y-3">
+<button class="w-full bg-primary text-background-dark font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">refresh</span>
+            Analyze Again
+        </button>
+<button class="w-full bg-slate-200 dark:bg-slate-800/60 text-slate-900 dark:text-slate-100 font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-slate-300 dark:hover:bg-slate-700/60 transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+            Save Result
+        </button>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="border-t border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark px-4 pb-6 pt-2">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">history</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">History</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">insights</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Insights</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Settings</p>
+</a>
+</div>
+</div>
+</body></html>

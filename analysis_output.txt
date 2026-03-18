@@ -1,0 +1,5 @@
+﻿Analyzing flutter_app...                                        
+
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\widgets\confidence_trend_graph.dart:1:8 - unnecessary_import
+   info - Use 'const' for final variables initialized to a constant value - lib\widgets\confidence_trend_graph.dart:95:5 - prefer_const_declarations
+
